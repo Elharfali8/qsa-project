@@ -1,10 +1,11 @@
 import { navLinks } from '@/utils/constants'
+import { Menu } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 
 const Navbar = () => {
   return (
-    <nav className='w-full max-w-300 mx-auto '>
+    <nav className='w-full max-w-300 mx-auto px-4 lg:px-0'>
       <div className='flex items-center justify-between'>
         <Link href='/'>
           <Image
@@ -32,6 +33,13 @@ const Navbar = () => {
           <a href='/contact' className='capitalize bg-green-600 text-white px-8 py-2 rounded-xl font-medium text-lg transition hover:brightness-90'>
             contact
             </a>
+        </div>
+
+        {/* Nav Mobile */}
+        <div className='lg:hidden flex items-center justify-center'>
+          <button type='button' className='bg-green-100 shadow-md cursor-pointer hover:scale-105 transition ease-in-out rounded-xl p-1'>
+            <Menu size={27} />
+          </button>
         </div>
       </div>
     </nav>
