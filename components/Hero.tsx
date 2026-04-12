@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const Hero = () => {
   return (
-    <section className="relative w-full min-h-[550px] md:min-h-[650px] flex items-center">
+    <section className="relative w-full min-h-137.5 md:min-h-162.5 flex items-center">
 
       {/* IMAGE */}
       <Image
